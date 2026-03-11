@@ -1,0 +1,5 @@
+package com.lpu.credit.repository;
+
+public interface CreditRepository {
+
+}

@@ -1,0 +1,55 @@
+#It is for instance name 
+spring.application.name=Api_Gateway     
+
+server.port=8888
+
+#spring.cloud.gateway.routes[0].id=user-service
+#spring.cloud.gateway.routes[0].uri=http://localhost:8081
+#spring.cloud.gateway.routes[0].predicates[0]=Path=/users/**
+#
+#spring.cloud.gateway.routes[1].id=product-service
+#spring.cloud.gateway.routes[1].uri=http://localhost:8082
+#spring.cloud.gateway.routes[1].predicates[0]=Path=/products/**
+#
+#spring.cloud.gateway.routes[2].id=credit-service
+#spring.cloud.gateway.routes[2].uri=http://localhost:8083
+#spring.cloud.gateway.routes[2].predicates[0]=Path=/credits/**
+
+
+#							DOING MANUALLY
+#spring.cloud.gateway.routes[0].id=user-service
+#spring.cloud.gateway.routes[0].uri=http://localhost:8081
+#spring.cloud.gateway.routes[0].predicates[0]=Path=/gateway/users/**
+#spring.cloud.gateway.routes[0].filters[0]=StripPrefix=1
+
+#spring.cloud.gateway.routes[1].id=product-service
+#spring.cloud.gateway.routes[1].uri=http://localhost:8082
+#spring.cloud.gateway.routes[1].predicates[0]=Path=/gateway/products/**
+#spring.cloud.gateway.routes[1].filters[0]=StripPrefix=1
+
+#spring.cloud.gateway.routes[2].id=credit-service
+#spring.cloud.gateway.routes[2].uri=http://localhost:8083
+#spring.cloud.gateway.routes[2].predicates[0]=Path=/gateway/creditcard/credits/**
+#spring.cloud.gateway.routes[2].filters[0]=StripPrefix=2
+
+
+#do not use serviceUrl instead use service-url because Spring Boot standardized configuration naming to kebab-case (with -)...thats official recommendation..
+#eureka.client.serviceUrl.defaultZone=http://localhost:8761/registry/eureka 
+
+
+eureka.client.serviceUrl.defaultZone=http://localhost:8761/registry/eureka /
+
+#Enabled Dynamic Routing
+spring.cloud.gateway.discovery.locator.enabled=true
+spring.cloud.gateway.server.webflux.discovery.locator.enabled=true
+
+
+#END-POINT will work like :-
+#http://localhost:8888/USERS/users  -> and after call your api for user microservice or user project or user discovery client or user service
+#http://localhost:8888/PRODUCT/products  -> and after call your api for product microservice or product project or product discovery client or product service
+#http://localhost:8888/CREDIT/credits  -> and after call your api for credit microservice or credit project or credit discovery client or credit service
+
+
+
+#Lowercase for Instance on Eureka Server
+#spring.cloud.gateway.server.webflux.discovery.locator.lower-case-service-id=true

@@ -1,0 +1,12 @@
+package com.lpu.credit.entity;
+
+import jakarta.persistence.GenerationType;
+
+@Entity
+@Table(name = "credits")
+public class Credit {
+
+	@Id
+	@GeneratedValue(stratgey = GenerationType.IDENTITY)
+	private int id;
+}

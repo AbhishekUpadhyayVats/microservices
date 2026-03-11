@@ -1,0 +1,13 @@
+package com.lpu.product.entity;
+
+import jakarta.persistence.GenerationType;
+
+@Entity
+@Table(name = "products")
+public class Product {
+	
+	@Id
+	@GeneratedValue(strategy = GenerationType.IDENTITY)
+	private int id;
+	
+}

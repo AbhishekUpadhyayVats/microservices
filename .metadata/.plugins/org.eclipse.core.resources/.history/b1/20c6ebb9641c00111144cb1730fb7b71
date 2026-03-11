@@ -1,0 +1,5 @@
+package com.lpu.user.repository;
+
+public interface UserRepository {
+
+}

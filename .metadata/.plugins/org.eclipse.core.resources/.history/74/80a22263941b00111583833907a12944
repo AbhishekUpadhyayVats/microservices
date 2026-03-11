@@ -1,0 +1,5 @@
+package com.lpu.credit.entity;
+
+public class Credit {
+
+}

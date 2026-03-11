@@ -1,0 +1,5 @@
+package com.lpu.product.repository;
+
+public interface ProductRepository {
+
+}

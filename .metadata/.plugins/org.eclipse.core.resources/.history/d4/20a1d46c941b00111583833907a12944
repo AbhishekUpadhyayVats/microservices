@@ -1,0 +1,9 @@
+package com.lpu.credit.entity;
+
+@Entity
+@Table(name = "credits")
+public class Credit {
+
+	@Id
+	@GeneratedValue(stratgey = GenerationType.IDENTITY)
+}
